@@ -2,9 +2,9 @@
 # https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/
 
 asana==5.0.0
-python-dotenv==0.13.0
+python-dotenv==1.2.2
 langchain==0.2.6
-langchain-community==0.2.6
+langchain-community==0.3.27
 langchain-huggingface==0.0.3
-langchain-core==0.2.10
-streamlit==1.36.0
+langchain-core==1.2.28
+streamlit==1.54.0
